@@ -1,6 +1,7 @@
 📰 Fake News Detection using NLP
 
 Overview
+
 Fake news has become a major challenge in the digital era, spreading misinformation rapidly through social media and online platforms.
 This project implements a machine learning–based Fake News Detection system using Natural Language Processing (NLP) techniques to classify news articles as FAKE or REAL based on textual content.
 
